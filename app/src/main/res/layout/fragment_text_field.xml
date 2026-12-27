@@ -1,0 +1,56 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <dev.designsystem.textfield.DsTextField
+            android:id="@+id/demo_text"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:hint="Texto" app:dsTextFieldType="text"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <dev.designsystem.textfield.DsTextField
+            android:id="@+id/demo_numeric"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Número" app:dsTextFieldType="numeric"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/demo_text" />
+
+        <dev.designsystem.textfield.DsTextField
+            android:id="@+id/demo_dropdown"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Selecione uma opção" app:dsTextFieldType="dropdown"
+            app:dsTextFieldOptions="@array/text_field_demo_options"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/demo_numeric" />
+
+        <dev.designsystem.textfield.DsTextField
+            android:id="@+id/demo_cpf"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="CPF" app:dsTextFieldType="special" app:dsTextFieldMask="000.000.000-00"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/demo_dropdown" />
+
+        <dev.designsystem.textfield.DsTextField
+            android:id="@+id/demo_phone"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Telefone" app:dsTextFieldType="special" app:dsTextFieldMask="(00)0000-0000"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/demo_cpf" />
+
+        <dev.designsystem.textfield.DsTextField
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Código XX/XX" app:dsTextFieldType="special" app:dsTextFieldMask="XX/XX"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/demo_phone" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

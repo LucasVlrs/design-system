@@ -1,0 +1,21 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <dev.designsystem.topbar.DsTopBar
+        android:id="@+id/demo_top_bar"
+        android:layout_width="0dp" android:layout_height="wrap_content"
+        app:dsTopBarTitle="Preferências da tela"
+        app:dsTopBarActionIcon="@drawable/ic_more"
+        app:dsTopBarActionDescription="Mais opções"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <dev.designsystem.topbar.DsTopBar
+        android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:dsTopBarTitle="Página inicial" app:dsTopBarShowBack="false"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/demo_top_bar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="text_field_demo_options">
+        <item>Primeira opção</item>
+        <item>Segunda opção</item>
+        <item>Terceira opção</item>
+    </string-array>
+</resources>

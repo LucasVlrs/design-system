@@ -1,0 +1,6 @@
+<resources>
+    <color name="ds_title">#20202A</color>
+    <dimen name="ds_top_bar_height">56dp</dimen>
+    <string name="ds_back">Voltar</string>
+    <string name="ds_action">Ação</string>
+</resources>

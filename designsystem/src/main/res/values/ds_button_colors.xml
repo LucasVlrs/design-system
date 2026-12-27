@@ -1,0 +1,4 @@
+<resources>
+    <color name="ds_button_disabled">#D9D9E0</color>
+    <color name="ds_button_disabled_text">#595966</color>
+</resources>

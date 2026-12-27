@@ -1,0 +1,30 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <dev.designsystem.button.DsButton
+        android:id="@+id/demo_primary"
+        android:layout_width="0dp" android:layout_height="wrap_content"
+        app:dsButtonText="Continuar" app:dsButtonType="primary" app:dsButtonSize="small"
+        app:dsButtonIconRight="@drawable/ic_arrow_right"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <dev.designsystem.button.DsButton
+        android:id="@+id/demo_secondary"
+        android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:dsButtonText="Detalhes" app:dsButtonType="secondary" app:dsButtonSize="medium"
+        app:dsButtonIconLeft="@drawable/ic_arrow_right"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/demo_primary" />
+
+    <dev.designsystem.button.DsButton
+        android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:enabled="false"
+        app:dsButtonText="Indisponível" app:dsButtonSize="large"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/demo_secondary" />
+</androidx.constraintlayout.widget.ConstraintLayout>

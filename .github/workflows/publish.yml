@@ -1,0 +1,30 @@
+name: Publish Android library
+on:
+  push:
+    tags:
+      - 'v*'
+permissions:
+  contents: read
+  packages: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: android-actions/setup-android@v3
+      - name: Install Android SDK
+        run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
+      - name: Publish
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_ACTOR: ${{ github.actor }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          chmod +x gradlew
+          ./gradlew :designsystem:publishReleasePublicationToGitHubPackagesRepository \
+            -PreleaseVersion="${GITHUB_REF_NAME#v}" \
+            -PgithubPackagesUrl="https://maven.pkg.github.com/$REPOSITORY"
