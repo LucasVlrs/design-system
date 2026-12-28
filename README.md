@@ -42,8 +42,8 @@ Com as alterações já commitadas na branch atual, execute no PowerShell:
 
 ```powershell
 git push origin HEAD
-git tag v1.0.0
-git push origin v1.0.0
+git tag v1.0.1
+git push origin v1.0.1
 ```
 
 No GitHub, abra **Actions → Publish Android library** e confira se a execução terminou com sucesso. O pacote aparece em **Packages** após a publicação.
@@ -68,7 +68,7 @@ No `build.gradle.kts` do app consumidor:
 
 ```kotlin
 dependencies {
-    implementation("dev.designsystem:designsystem:1.0.0")
+    implementation("dev.designsystem:designsystem:1.0.1")
 }
 ```
 
@@ -80,11 +80,11 @@ Depois de alterar a biblioteca e criar o commit, publique uma nova tag, por exem
 
 ```powershell
 git push origin HEAD
-git tag v1.0.1
-git push origin v1.0.1
+git tag v1.0.2
+git push origin v1.0.2
 ```
 
-Quando o workflow terminar, altere a dependência do projeto consumidor para `1.0.1` e sincronize o Gradle. Cada versão publicada deve ter uma tag nova.
+Quando o workflow terminar, altere a dependência do projeto consumidor para `1.0.2` e sincronize o Gradle. Cada versão publicada deve ter uma tag nova.
 
 Para gerar o AAR localmente, execute `.\gradlew.bat :designsystem:assembleRelease`.
 ## Button
