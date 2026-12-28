@@ -32,25 +32,34 @@ Em Kotlin, use `button.bind(ButtonModel("Continuar"))` e o listener padrão `set
 
 A paleta Android está em `designsystem/src/main/res/values/colors.xml`. A fonte CSS está em `designsystem/tokens/colors.css`. Após editá-la, execute `./scripts/sync-colors.ps1` para atualizar os recursos Android.
 
-## Publicar e atualizar em outros projetos
+## Publicação e atualizações
 
-O pacote Android é `dev.designsystem:designsystem`. Cada tag `vX.Y.Z` publica a versão `X.Y.Z` no GitHub Packages. O workflow compila e executa os testes da biblioteca antes de publicar.
+A versão **1.0.1** foi publicada com sucesso no [GitHub Actions](https://github.com/LucasVlrs/design-system/actions/runs/52288748432).
 
-### Primeira publicação
+- Repositório Maven: `https://maven.pkg.github.com/lucasvlrs/design-system`
+- Dependência: `dev.designsystem:designsystem:1.0.1`
+- Workflow: `.github/workflows/publish.yml`
 
-Com as alterações já commitadas na branch atual, execute no PowerShell:
+### Publicar a próxima versão
+
+Após alterar o código, execute no PowerShell, na pasta do projeto. O exemplo publica a versão `1.0.2`.
 
 ```powershell
+git status
+git add .
+git commit -m "Descreva as alterações"
 git push origin HEAD
-git tag v1.0.1
-git push origin v1.0.1
+git tag v1.0.2
+git push origin v1.0.2
 ```
 
-No GitHub, abra **Actions → Publish Android library** e confira se a execução terminou com sucesso. O pacote aparece em **Packages** após a publicação.
+Confira **GitHub → Actions → Publish Android library**. Quando a execução terminar com sucesso, a versão estará disponível em Packages.
 
-### Configurar o projeto consumidor
+Para as próximas versões, substitua `1.0.2` por uma versão ainda não utilizada. Use `1.0.3` para correções, `1.1.0` para novos recursos compatíveis e `2.0.0` para mudanças incompatíveis. Consulte as tags existentes com `git tag --list`.
 
-No `settings.gradle.kts`, adicione este repositório dentro de `dependencyResolutionManagement.repositories`, mantendo `google()` e `mavenCentral()`:
+### Configurar outro projeto Android
+
+No `settings.gradle.kts` do projeto consumidor, adicione o repositório dentro de `dependencyResolutionManagement.repositories`, mantendo `google()` e `mavenCentral()`.
 
 ```kotlin
 maven {
@@ -62,9 +71,9 @@ maven {
 }
 ```
 
-Configure `GITHUB_ACTOR` com seu usuário GitHub e `GITHUB_TOKEN` com um token clássico que tenha acesso de leitura ao pacote (`read:packages`). Disponibilize essas variáveis ao processo do Gradle/Android Studio. Não grave o token no repositório. Consulte a [documentação do GitHub Packages](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-gradle-registry).
+Disponibilize `GITHUB_ACTOR` com seu usuário GitHub e `GITHUB_TOKEN` com um token clássico com acesso de leitura ao pacote (`read:packages`) ao processo do Gradle/Android Studio. Não inclua o token no repositório. Veja a [documentação do GitHub Packages](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-gradle-registry).
 
-No `build.gradle.kts` do app consumidor:
+No `app/build.gradle.kts` do consumidor, adicione a versão publicada.
 
 ```kotlin
 dependencies {
@@ -72,21 +81,20 @@ dependencies {
 }
 ```
 
-Faça **Sync Now** no Android Studio.
+Clique em **Sync Now** no Android Studio.
 
-### Publicar uma atualização
+### Atualizar o projeto consumidor
 
-Depois de alterar a biblioteca e criar o commit, publique uma nova tag, por exemplo:
+Após publicar `1.0.2`, altere a dependência no consumidor e sincronize o Gradle.
 
-```powershell
-git push origin HEAD
-git tag v1.0.2
-git push origin v1.0.2
+```kotlin
+implementation("dev.designsystem:designsystem:1.0.2")
 ```
 
-Quando o workflow terminar, altere a dependência do projeto consumidor para `1.0.2` e sincronize o Gradle. Cada versão publicada deve ter uma tag nova.
+A atualização da versão no consumidor é manual. O workflow publica a biblioteca quando uma nova tag é enviada.
 
 Para gerar o AAR localmente, execute `.\gradlew.bat :designsystem:assembleRelease`.
+
 ## Button
 
 ```xml
