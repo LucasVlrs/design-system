@@ -20,7 +20,7 @@ No `app/build.gradle.kts`, adicione a versão desejada.
 
 ```kotlin
 dependencies {
-    implementation("com.github.LucasVlrs.design-system:designsystem:v0.1.0")
+    implementation("com.github.LucasVlrs:design-system:v0.1.0")
 }
 ```
 
