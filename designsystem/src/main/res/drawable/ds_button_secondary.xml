@@ -1,0 +1,4 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:drawable="@drawable/ds_button_disabled_secondary" />
+    <item android:drawable="@drawable/ds_button_enabled_secondary" />
+</selector>

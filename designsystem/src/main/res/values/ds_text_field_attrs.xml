@@ -1,0 +1,20 @@
+<resources>
+    <declare-styleable name="DsTextField">
+        <attr name="android:hint" />
+        <attr name="dsTextFieldType" format="enum">
+            <enum name="text" value="0" />
+            <enum name="numeric" value="1" />
+            <enum name="dropdown" value="2" />
+            <enum name="special" value="3" />
+        </attr>
+        <attr name="dsTextFieldMask" format="string" />
+        <attr name="dsTextFieldOptions" format="reference" />
+        <attr name="dsTextFieldValue" format="string" />
+    </declare-styleable>
+    <dimen name="ds_text_field_height">52dp</dimen>
+    <dimen name="ds_text_field_radius">10dp</dimen>
+    <color name="ds_text_field_border">#B7B7C3</color>
+    <color name="ds_text_field_text">#20202A</color>
+    <color name="ds_text_field_hint">#686878</color>
+    <color name="ds_text_field_disabled">#EEEEF1</color>
+</resources>

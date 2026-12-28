@@ -1,0 +1,52 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:minHeight="@dimen/ds_text_field_height"
+        android:paddingStart="@dimen/ds_space_md"
+        android:paddingEnd="@dimen/ds_space_md"
+        android:background="@drawable/ds_text_field_background"
+        android:duplicateParentState="true">
+
+        <AutoCompleteTextView
+            android:id="@+id/ds_text_field_input"
+            android:layout_width="0dp"
+            android:layout_marginEnd="8dp"
+            app:layout_goneMarginEnd="0dp"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/ds_text_field_height"
+            android:padding="0dp"
+            android:background="@null"
+            android:textColor="@color/ds_text_field_text"
+            android:textColorHint="@color/ds_text_field_hint"
+            android:textSize="16sp"
+            android:singleLine="true"
+            android:saveEnabled="false"
+            android:importantForAutofill="auto"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/ds_text_field_dropdown"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <ImageView
+            android:id="@+id/ds_text_field_dropdown"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ds_ic_dropdown"
+            android:visibility="gone"
+            android:importantForAccessibility="no"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

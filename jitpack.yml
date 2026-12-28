@@ -1,0 +1,9 @@
+jdk:
+  - openjdk21
+
+before_install:
+  - chmod +x gradlew
+  - bash scripts/jitpack-setup.sh
+
+install:
+  - ./gradlew :designsystem:publishReleasePublicationToMavenLocal

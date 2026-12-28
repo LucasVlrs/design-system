@@ -1,0 +1,31 @@
+<resources>
+    <declare-styleable name="DsTextArea">
+        <attr name="dsTextAreaText" format="string" />
+        <attr name="dsTextAreaStyle" format="enum">
+            <enum name="normal" value="0" />
+            <enum name="title1" value="1" />
+            <enum name="title2" value="2" />
+            <enum name="title3" value="3" />
+        </attr>
+    </declare-styleable>
+    <style name="DsTextAreaNormal" parent="">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="DsTextAreaTitle1" parent="">
+        <item name="android:textSize">32sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="DsTextAreaTitle2" parent="">
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="DsTextAreaTitle3" parent="">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

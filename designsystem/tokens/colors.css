@@ -1,0 +1,125 @@
+/* Design System color palette. Source for Android colors.xml. */
+:root {
+  --white: #FFFFFF;
+  --black: #000000;
+
+  --red-100: #FCEEEE;
+  --red-200: #F9D7D7;
+  --red-300: #F6B1B1;
+  --red-400: #F18383;
+  --red-500: #EB4C4C;
+  --red-600: #DE1B1B;
+  --red-700: #AE1919;
+  --red-800: #791515;
+  --red-900: #480F0F;
+
+  --orange-100: #FCF5EE;
+  --orange-200: #F9E8D7;
+  --orange-300: #F6D4B1;
+  --orange-400: #F1BA83;
+  --orange-500: #EB9C4C;
+  --orange-600: #DE7D1B;
+  --orange-700: #AE6319;
+  --orange-800: #794715;
+  --orange-900: #482B0F;
+
+  --yellow-100: #FCFCEE;
+  --yellow-200: #F9F9D7;
+  --yellow-300: #F6F6B1;
+  --yellow-400: #F1F183;
+  --yellow-500: #EBEB4C;
+  --yellow-600: #DEDE1B;
+  --yellow-700: #AEAE19;
+  --yellow-800: #797915;
+  --yellow-900: #48480F;
+
+  --lime-100: #F5FCEE;
+  --lime-200: #E8F9D7;
+  --lime-300: #D4F6B1;
+  --lime-400: #BAF183;
+  --lime-500: #9CEB4C;
+  --lime-600: #7DDE1B;
+  --lime-700: #63AE19;
+  --lime-800: #477915;
+  --lime-900: #2B480F;
+
+  --green-100: #EEFCEE;
+  --green-200: #D7F9D7;
+  --green-300: #B1F6B1;
+  --green-400: #83F183;
+  --green-500: #4CEB4C;
+  --green-600: #1BDE1B;
+  --green-700: #19AE19;
+  --green-800: #157915;
+  --green-900: #0F480F;
+
+  --teal-100: #EEFCF8;
+  --teal-200: #D7F9F1;
+  --teal-300: #B1F6E5;
+  --teal-400: #83F1D6;
+  --teal-500: #4CEBC3;
+  --teal-600: #1BDEAE;
+  --teal-700: #19AE89;
+  --teal-800: #157960;
+  --teal-900: #0F4839;
+
+  --cyan-100: #EEFAFC;
+  --cyan-200: #D7F4F9;
+  --cyan-300: #B1EBF6;
+  --cyan-400: #83DFF1;
+  --cyan-500: #4CD1EB;
+  --cyan-600: #1BBEDE;
+  --cyan-700: #1995AE;
+  --cyan-800: #156979;
+  --cyan-900: #0F3E48;
+
+  --blue-100: #EEF2FC;
+  --blue-200: #D7E2F9;
+  --blue-300: #B1C8F6;
+  --blue-400: #83A8F1;
+  --blue-500: #4C81EB;
+  --blue-600: #1B5CDE;
+  --blue-700: #194BAE;
+  --blue-800: #153779;
+  --blue-900: #0F2248;
+
+  --indigo-100: #EFEEFC;
+  --indigo-200: #DAD7F9;
+  --indigo-300: #B7B1F6;
+  --indigo-400: #8C83F1;
+  --indigo-500: #594CEB;
+  --indigo-600: #2C1BDE;
+  --indigo-700: #2519AE;
+  --indigo-800: #1E1579;
+  --indigo-900: #140F48;
+
+  --violet-100: #F5EEFC;
+  --violet-200: #E8D7F9;
+  --violet-300: #D4B1F6;
+  --violet-400: #BA83F1;
+  --violet-500: #9C4CEB;
+  --violet-600: #7D1BDE;
+  --violet-700: #6319AE;
+  --violet-800: #471579;
+  --violet-900: #2B0F48;
+
+  --magenta-100: #FCEEFC;
+  --magenta-200: #F9D7F9;
+  --magenta-300: #F6B1F6;
+  --magenta-400: #F183F1;
+  --magenta-500: #EB4CEB;
+  --magenta-600: #DE1BDE;
+  --magenta-700: #AE19AE;
+  --magenta-800: #791579;
+  --magenta-900: #480F48;
+
+  --pink-100: #FCEEF5;
+  --pink-200: #F9D7E8;
+  --pink-300: #F6B1D4;
+  --pink-400: #F183BA;
+  --pink-500: #EB4C9C;
+  --pink-600: #DE1B7D;
+  --pink-700: #AE1963;
+  --pink-800: #791547;
+  --pink-900: #480F2B;
+}
