@@ -13,11 +13,11 @@ class BottomNavigationFragment : Fragment(R.layout.fragment_bottom_navigation) {
         val navigation = view.findViewById<DsBottomNavigation>(R.id.demo_navigation)
         val page = view.findViewById<TextView>(R.id.navigation_page)
         val items = listOf(
-            BottomNavigationItem("Início", android.R.drawable.ic_menu_view, "Início"),
-            BottomNavigationItem("Busca", android.R.drawable.ic_menu_search, "Busca"),
-            BottomNavigationItem("Favoritos", android.R.drawable.btn_star_big_on, "Favoritos"),
-            BottomNavigationItem("Perfil", android.R.drawable.ic_menu_myplaces, "Perfil"),
-            BottomNavigationItem("Ajustes", android.R.drawable.ic_menu_preferences, "Ajustes")
+            BottomNavigationItem("Início", R.drawable.ic_navigation_home),
+            BottomNavigationItem("Busca", R.drawable.ic_navigation_search, "Busca"),
+            BottomNavigationItem("Favoritos", R.drawable.ic_navigation_star),
+            BottomNavigationItem("Perfil", R.drawable.ic_navigation_person, "Perfil"),
+            BottomNavigationItem("Ajustes", R.drawable.ic_navigation_settings, "Ajustes")
         )
         navigation.setItems(items)
         page.text = navigation.selectedItem?.id
@@ -28,3 +28,4 @@ class BottomNavigationFragment : Fragment(R.layout.fragment_bottom_navigation) {
         }
     }
 }
+
