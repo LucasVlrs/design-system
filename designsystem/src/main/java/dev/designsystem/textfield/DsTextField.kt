@@ -15,6 +15,7 @@ import android.widget.AutoCompleteTextView
 import android.widget.FrameLayout
 import android.widget.ImageView
 import dev.designsystem.R
+import dev.designsystem.databinding.DsTextFieldBinding
 
 class DsTextField @JvmOverloads constructor(
     context: Context,
@@ -31,10 +32,10 @@ class DsTextField @JvmOverloads constructor(
     val rawValue: String get() = viewModel.rawValue
 
     init {
-        LayoutInflater.from(context).inflate(R.layout.ds_text_field, this, true)
+        val binding = DsTextFieldBinding.inflate(LayoutInflater.from(context), this, true)
         getChildAt(0).isDuplicateParentStateEnabled = true
-        input = findViewById(R.id.ds_text_field_input)
-        dropdown = findViewById(R.id.ds_text_field_dropdown)
+        input = binding.dsTextFieldInput
+        dropdown = binding.dsTextFieldDropdown
         val a = context.obtainStyledAttributes(attrs, R.styleable.DsTextField, defStyleAttr, 0)
         val model = try {
             TextFieldModel(

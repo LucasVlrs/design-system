@@ -6,6 +6,7 @@ import android.view.LayoutInflater
 import android.widget.FrameLayout
 import android.widget.TextView
 import dev.designsystem.R
+import dev.designsystem.databinding.DsTextAreaBinding
 
 class DsTextArea @JvmOverloads constructor(
     context: Context,
@@ -15,8 +16,8 @@ class DsTextArea @JvmOverloads constructor(
     private val textView: TextView
 
     init {
-        LayoutInflater.from(context).inflate(R.layout.ds_text_area, this, true)
-        textView = findViewById(R.id.ds_text_area_text)
+        val binding = DsTextAreaBinding.inflate(LayoutInflater.from(context), this, true)
+        textView = binding.dsTextAreaText
         val a = context.obtainStyledAttributes(attrs, R.styleable.DsTextArea, defStyleAttr, 0)
         val model = try {
             TextAreaModel(

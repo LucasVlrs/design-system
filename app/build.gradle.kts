@@ -1,6 +1,7 @@
 plugins { alias(libs.plugins.android.application) }
 
 android {
+    buildFeatures { dataBinding = true }
     namespace = "com.example.designsystem"
     compileSdk { version = release(37) }
     defaultConfig {

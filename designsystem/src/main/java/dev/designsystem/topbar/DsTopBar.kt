@@ -10,6 +10,7 @@ import android.widget.FrameLayout
 import android.widget.ImageButton
 import android.widget.TextView
 import dev.designsystem.R
+import dev.designsystem.databinding.DsTopBarBinding
 
 class DsTopBar @JvmOverloads constructor(
     context: Context,
@@ -23,10 +24,10 @@ class DsTopBar @JvmOverloads constructor(
     private var backListener: View.OnClickListener? = null
 
     init {
-        LayoutInflater.from(context).inflate(R.layout.ds_top_bar, this, true)
-        titleView = findViewById(R.id.ds_top_bar_title)
-        back = findViewById(R.id.ds_top_bar_back)
-        action = findViewById(R.id.ds_top_bar_action)
+        val binding = DsTopBarBinding.inflate(LayoutInflater.from(context), this, true)
+        titleView = binding.dsTopBarTitle
+        back = binding.dsTopBarBack
+        action = binding.dsTopBarAction
         val a = context.obtainStyledAttributes(attrs, R.styleable.DsTopBar, defStyleAttr, 0)
         val model = try {
             TopBarModel(

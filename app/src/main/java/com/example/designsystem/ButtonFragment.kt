@@ -4,11 +4,13 @@ import android.os.Bundle
 import android.view.View
 import android.widget.Toast
 import androidx.fragment.app.Fragment
+import com.example.designsystem.databinding.FragmentButtonBinding
 
 class ButtonFragment : Fragment(R.layout.fragment_button) {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
-        for (id in listOf(R.id.demo_primary, R.id.demo_secondary)) {
-            view.findViewById<View>(id).setOnClickListener {
+        val binding = FragmentButtonBinding.bind(view)
+        for (button in listOf(binding.demoPrimary, binding.demoSecondary)) {
+            button.setOnClickListener {
                 Toast.makeText(requireContext(), "Botão acionado", Toast.LENGTH_SHORT).show()
             }
         }

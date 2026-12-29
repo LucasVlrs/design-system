@@ -9,6 +9,7 @@ import android.view.ViewConfiguration
 import android.view.animation.DecelerateInterpolator
 import android.widget.FrameLayout
 import dev.designsystem.R
+import dev.designsystem.databinding.DsBottomNavigationBinding
 import kotlin.math.abs
 import kotlin.math.roundToInt
 
@@ -51,8 +52,8 @@ class DsBottomNavigation @JvmOverloads constructor(
         }
 
     init {
-        LayoutInflater.from(context).inflate(R.layout.ds_bottom_navigation, this, true)
-        navigationLayout = findViewById(R.id.ds_bottom_navigation_layout)
+        val binding = DsBottomNavigationBinding.inflate(LayoutInflater.from(context), this, true)
+        navigationLayout = binding.root as BottomNavigationLayout
         readAttributes(attrs, defStyleAttr)
     }
 
