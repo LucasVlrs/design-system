@@ -6,18 +6,16 @@ import android.view.View
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
-import dev.designsystem.R
+import dev.designsystem.databinding.DsBottomNavigationItemBinding
 
 internal class BottomNavigationItemView(context: Context) : LinearLayout(context) {
     private val icon: ImageView
     private val label: TextView
 
     init {
-        LayoutInflater.from(context).inflate(R.layout.ds_bottom_navigation_item, this, true)
-        // The XML root supplies the content and its interaction semantics.
-        val content = getChildAt(0)
-        icon = content.findViewById(R.id.ds_bottom_navigation_icon)
-        label = content.findViewById(R.id.ds_bottom_navigation_label)
+        val binding = DsBottomNavigationItemBinding.inflate(LayoutInflater.from(context), this, true)
+        icon = binding.dsBottomNavigationIcon
+        label = binding.dsBottomNavigationLabel
         orientation = VERTICAL
         gravity = android.view.Gravity.CENTER
         isFocusable = true

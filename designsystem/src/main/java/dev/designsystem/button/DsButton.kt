@@ -6,15 +6,15 @@ import android.view.ContextThemeWrapper
 import android.view.LayoutInflater
 import android.view.View
 import android.widget.FrameLayout
-import android.widget.ImageView
-import android.widget.TextView
 import dev.designsystem.R
+import dev.designsystem.databinding.DsButtonBinding
 
 class DsButton @JvmOverloads constructor(
     context: Context,
     attrs: AttributeSet? = null,
     defStyleAttr: Int = 0
 ) : FrameLayout(context, attrs, defStyleAttr, R.style.DsButtonHost) {
+    private lateinit var binding: DsButtonBinding
     private val viewModel: ButtonViewModel
 
     constructor(context: Context, model: ButtonModel) : this(context) {
@@ -62,14 +62,14 @@ class DsButton @JvmOverloads constructor(
         }
         val themed = ContextThemeWrapper(ContextThemeWrapper(context, size), type)
         removeAllViews()
-        LayoutInflater.from(context).cloneInContext(themed).inflate(R.layout.ds_button, this, true)
+        binding = DsButtonBinding.inflate(LayoutInflater.from(context).cloneInContext(themed), this, true)
         getChildAt(0).isDuplicateParentStateEnabled = true
     }
 
     private fun updateContent(model: ButtonModel) {
-        val label = findViewById<TextView>(R.id.ds_button_text)
-        val left = findViewById<ImageView>(R.id.ds_button_left)
-        val right = findViewById<ImageView>(R.id.ds_button_right)
+        val label = binding.dsButtonText
+        val left = binding.dsButtonLeft
+        val right = binding.dsButtonRight
         label.text = model.text
         label.visibility = if (model.text.isBlank()) View.GONE else View.VISIBLE
         left.visibility = View.GONE

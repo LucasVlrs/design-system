@@ -4,6 +4,7 @@ plugins {
 }
 
 android {
+    buildFeatures { dataBinding = true }
     namespace = "dev.designsystem"
     compileSdk { version = release(37) }
     defaultConfig { minSdk = 23 }
