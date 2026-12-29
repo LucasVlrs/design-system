@@ -1,0 +1,10 @@
+<resources>
+    <declare-styleable name="DsBottomNavigation">
+        <attr name="dsBottomNavigationColor" format="color" />
+        <attr name="dsBottomNavigationShowText" format="boolean" />
+        <attr name="dsBottomNavigationShape" format="enum">
+            <enum name="straight" value="0" />
+            <enum name="curved" value="1" />
+        </attr>
+    </declare-styleable>
+</resources>
